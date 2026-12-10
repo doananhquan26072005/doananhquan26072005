@@ -1,14 +1,14 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7B2FF7&height=200&section=header&text=Doan%20Anh%20Quan&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20Perception&descAlignY=58&descSize=18&animation=fadeIn" alt="Doan Anh Quan" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=720&lines=Xin+chao!+I'm+Doan+Anh+Quan;AI+Engineer+with+a+Computer+Vision+focus;AI+in+Action+K4+-+Track+4%3A+Perception;Teaching+cameras+to+spot+sleepy+drivers;Professional+false-alarm+hunter;Open+to+AI+Engineer+%28CV%29+internships" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=720&lines=Xin+chao!+I'm+Doan+Anh+Quan+%F0%9F%91%8B;AI+Engineer+%C2%B7+Computer+Vision+%C2%B7+Perception;Just+wrapped+my+first+industry+internship+%F0%9F%9A%97;Professional+false-alarm+hunter+%F0%9F%9A%A8;Teaching+models+Vietnamese+Sign+Language+%F0%9F%A4%9F;if+(coffee+%3E+0)+%7B+train()+%7D+%E2%98%95" alt="Typing intro" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/📍-Ho_Chi_Minh_City-7B2FF7?style=flat-square" alt="Location" />
   <img src="https://img.shields.io/badge/🎓-HCMUS_'27-00A3FF?style=flat-square" alt="HCMUS" />
   <img src="https://img.shields.io/badge/🚗-AI_in_Action_K4-00C2D1?style=flat-square" alt="AI in Action K4" />
-  <img src="https://img.shields.io/badge/🟢-Open_to_AI_Engineer_(CV)_internships-2EA44F?style=flat-square" alt="Open to AI Engineer (CV) internships" />
+  <img src="https://img.shields.io/badge/🟢-Open_to_AI_Engineer_(CV)_roles-2EA44F?style=flat-square" alt="Open to AI Engineer (CV) roles" />
   <img src="https://komarev.com/ghpvc/?username=doananhquan26072005&label=Profile%20views&color=7b2ff7&style=flat-square" alt="Profile views" />
 </p>
 
@@ -26,28 +26,43 @@ class DoanAnhQuan:
         "HCMUS, VNU-HCM": "B.Sc. Math & CS · 2023 – 2027 · GPA 3.63/4.0",
         "AI in Action K4": "VinUni × Vingroup · Track 4: Perception for AD & Robotics",
     }
-    working_on = ["DriverGuard 🚗💤", "Vietnamese Sign Language recognition 🤟"]
+    experience = ["AI Engineer Intern · Autonomous Driving perception 🚗", "RLHF data contributor 🧠"]
+    working_on = ["Vietnamese Sign Language recognition 🤟"]
     looking_for = ["AI Engineer (Computer Vision)", "Perception / Autonomous Driving"]
     speaks = {"Vietnamese": "native", "English": "TOEIC L&R 870"}
 
     def evaluate(self, model):
         # accuracy alone never gets the last word
         return model.accuracy, model.false_alarms_per_hour
+
+    def debug(self, bug):
+        while bug.exists():
+            self.coffee += 1  # ☕ the only debugger that never fails
 ```
 
-## 🔭 Right now (Oct 2026)
+## 🔭 Right now (Dec 2026)
 
-- 🚗 Joined **AI in Action** cohort 4 (VinUni × Vingroup), a 12-week full-time applied AI program, on **Track 4: Perception for Autonomous Driving & Robotics**
-- 💤 Shipping **DriverGuard**, our build-phase project: an on-device driver monitoring system
-- 🤟 Running experiments for my graduation thesis on **Vietnamese Sign Language** recognition
-- 🔍 Looking for an **AI Engineer internship** focused on computer vision, from model to deployed product (perception / autonomous driving is a big plus)
+- 🎓 Wrapping up **AI in Action** cohort 4 (VinUni × Vingroup), 12 weeks full-time, **Track 4: Perception for Autonomous Driving & Robotics**
+- 🚗 Finishing a 6-week **AI Engineer internship** on an autonomous-driving perception team, building KPI evaluation & regression-report tooling for perception models
+- 🤟 Back on my graduation thesis: **Vietnamese Sign Language** recognition
+- 🔍 Open to **AI Engineer (Computer Vision / Perception)** roles
+
+## 🎮 Achievements unlocked · 2026
+
+| | Achievement | |
+|:---:|---|:---:|
+| 🏆 | **Top 10 / 150+ projects** in the AI in Action build phase with DriverGuard | ✅ |
+| 🎤 | Demoed DriverGuard at VinUni Tech Career Day 2026 | ✅ |
+| 🏢 | First industry internship as an AI Engineer | ✅ |
+| 📚 | Finished 27 days of daily labs, LLMs → agents → perception | ✅ |
+| 🤟 | Graduation thesis on Vietnamese Sign Language | ⏳ loading... |
 
 ---
 
 ## 🛠️ Featured projects
 
 ### 🚗 DriverGuard: on-device driver drowsiness & distraction monitoring
-`team of 4 · main contributor · AI in Action build phase · 2026`
+`team of 4 · main contributor · AI in Action build phase · 2026 · 🏆 top 10 / 150+`
 
 [![Demo](https://img.shields.io/badge/Demo-YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/3y0aOBudGyk)
 [![Live](https://img.shields.io/badge/Live-Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)](https://c4-app-135.up.railway.app)
@@ -108,6 +123,10 @@ class DoanAnhQuan:
 ---
 
 ## 💼 Experience
+
+**AI Engineer Intern · Autonomous Driving perception team** · on-site · 11/2026 – 12/2026
+
+Built KPI evaluation and regression-report tooling to compare perception model versions, as part of the AI in Action on-site phase.
 
 **RLHF Data Contributor · Outlier (Scale AI)** · remote · 05/2024 – 01/2025
 
@@ -171,6 +190,10 @@ Ranked pairs of LLM responses on 6 quality criteria across 10+ domains to build 
 </p>
 
 <p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=doananhquan26072005&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/doananhquan26072005/doananhquan26072005/output/github-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/doananhquan26072005/doananhquan26072005/output/github-snake.svg" alt="Snake eating my contribution graph" />
@@ -184,6 +207,20 @@ Ranked pairs of LLM responses on 6 quality criteria across 10+ domains to build 
 - 🏋️ My models train on Kaggle and Colab. I train at the gym.
 - 📚 Reading books to widen my view, 🎮 gaming, and 🎬 over-analyzing films
 - 🚨 Ask me about false alarms per hour. I come with confidence intervals.
+- 🎲 I don't trust a result until it survives 3 seeds and a McNemar test.
+- 🐛 My code has no bugs. Only undocumented features.
+
+```text
+Current status
+🧠 Brain      ███████████████████░  95%   (thesis mode)
+☕ Coffee     █████████████████████ 105%  (overflow detected)
+🛌 Sleep      ██████░░░░░░░░░░░░░░  30%   (GPU queue said no)
+🎯 Motivation ████████████████████  100%  (always)
+```
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
+</p>
 
 ---
 
@@ -196,3 +233,4 @@ Ranked pairs of LLM responses on 6 quality criteria across 10+ domains to build 
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,100:00F7FF&height=110&section=footer" alt="" />
+
